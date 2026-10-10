@@ -1,4 +1,4 @@
-# 🚀 DevOps Home Server Bootstrap
+# Secure Server Bootstrap
 A **production-grade automation script** to transform a fresh Linux machine into a complete:
 
 <p align="center">
