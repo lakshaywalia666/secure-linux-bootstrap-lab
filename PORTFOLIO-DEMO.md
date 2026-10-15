@@ -1,7 +1,3 @@
-# Secure Server Bootstrap: portfolio demonstration
+# Demonstration scope
 
-Linux server setup covering runtimes, security, monitoring and backups.
-
-These images contain the cleaned application source, without production databases or private configuration. They are stored in a private Docker Hub repository. Runtime secrets are supplied by the local demo launcher.
-
-- `lakshaywalia666/portfolio-demos:secure-server-bootstrap-source-20261010-1`
+The demo serves the supplied Bash source for inspection. It does not run provisioning commands, create infrastructure or expose a live cluster. Build it from the public `Dockerfile.demo`; registry credentials are not required.
